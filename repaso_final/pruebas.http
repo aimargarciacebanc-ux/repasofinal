@@ -1,0 +1,81 @@
+// ============================================================
+// 1. PELÍCULAS (por código)
+// ============================================================
+
+### GET todas las películas (200)
+GET http://127.0.0.1:5110/api/peliculas
+
+### GET película por código (200)
+GET http://127.0.0.1:5110/api/peliculas/P002
+
+### GET película que no existe (404)
+GET http://127.0.0.1:5110/api/peliculas/P999
+
+### POST película nueva, será P003 (201)
+POST http://127.0.0.1:5110/api/peliculas
+Content-Type: application/json
+
+{
+  "titulo": "Akelarre",
+  "director": "Pablo Agüero",
+  "estreno": "2020-10-02T00:00:00"
+}
+
+### POST película con título repetido (409)
+POST http://127.0.0.1:5110/api/peliculas
+Content-Type: application/json
+
+{
+  "titulo": "Handia",
+  "director": "Otro",
+  "estreno": "2025-01-01T00:00:00"
+}
+
+
+### USUARIOS - GET usuario por id (200)
+GET http://127.0.0.1:5110/api/usuarios/2
+
+### GET usuario que no existe (404)
+GET http://127.0.0.1:5110/api/usuarios/99
+
+### PUT cambiar solo el nombre del usuario 1 (200)
+PUT http://127.0.0.1:5110/api/usuarios/1
+Content-Type: application/json
+
+{
+  "nombre": "Irati Goñi Lasa"
+}
+
+### PUT usuario 2 con SU PROPIO email, no es conflicto (200)
+PUT http://127.0.0.1:5110/api/usuarios/2
+Content-Type: application/json
+
+{
+  "email": "ander@cine.com"
+}
+
+### PUT usuario 3 con el email de OTRO usuario (409)
+PUT http://127.0.0.1:5110/api/usuarios/3
+Content-Type: application/json
+
+{
+  "email": "irati@cine.com"
+}
+
+### PUT usuario que no existe (404)
+PUT http://127.0.0.1:5110/api/usuarios/99
+Content-Type: application/json
+
+{
+  "nombre": "Nadie"
+}
+
+### DELETE borrar el usuario 3 (200)
+DELETE http://127.0.0.1:5110/api/usuarios/3
+
+### DELETE usuario que no existe (404)
+DELETE http://127.0.0.1:5110/api/usuarios/99
+
+
+### GET ruta inventada (404)
+GET http://127.0.0.1:5110/api/salas

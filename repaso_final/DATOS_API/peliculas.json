@@ -1,0 +1,23 @@
+[
+  {
+    "codigo": "P001",
+    "titulo": "Handia",
+    "director": "Aitor Arregi",
+    "estreno": "2017-09-22T00:00:00",
+    "estado": "En cartelera"
+  },
+  {
+    "codigo": "P002",
+    "titulo": "Loreak",
+    "director": "Jon Garaño",
+    "estreno": "2014-10-31T00:00:00",
+    "estado": "Retirada"
+  },
+  {
+    "codigo": "P003",
+    "titulo": "Akelarre",
+    "director": "Pablo Agüero",
+    "estreno": "2020-10-02T00:00:00",
+    "estado": "En cartelera"
+  }
+]
